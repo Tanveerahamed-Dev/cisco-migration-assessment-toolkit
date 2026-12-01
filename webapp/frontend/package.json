@@ -28,7 +28,7 @@
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "react-force-graph-3d": "^1.29.2",
-    "react-router": "8.4.0",
+    "react-router": "8.5.1",
     "three": "^0.185.1"
   },
   "devDependencies": {
