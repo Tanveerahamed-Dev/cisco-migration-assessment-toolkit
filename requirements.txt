@@ -13,9 +13,9 @@ uvicorn[standard]>=0.27,<1
 python-multipart>=0.0.9,<1
 # Engine-owned UI projection responses are validated before delivery.
 jsonschema==4.26.0
-jsonschema-rs==0.58.6
+jsonschema-rs==0.64.1
 referencing==0.37.0
 
 # Atlas R2 qualification receipts verify Ed25519 signatures directly. This
 # compatibility path mirrors pyproject.toml's explicit security boundary.
-cryptography>=50,<51
+cryptography>=50,<52
