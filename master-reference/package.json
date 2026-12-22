@@ -32,7 +32,7 @@
     "oxlint": "1.76.0",
     "react-server-dom-webpack": "19.3.0",
     "typescript": "5.9.3",
-    "vinext": "0.2.1",
+    "vinext": "1.4.9",
     "vite": "8.2.4",
     "wrangler": "4.148.0"
   },
